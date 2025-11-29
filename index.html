@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio: Combinadores</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Mi Página</h1>
+    <p class="subtitulo">Ejemplo de combinadores en CSS</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Sección principal</h2>
+
+      <!-- 1) p que es hijo directo de section -> debe quedar verde (section > p) -->
+      <p>Este es un hijo directo (section > p).</p>
+
+      <!-- 2) .dayanna contiene un párrafo -> .dayanna p tiene prioridad y será verde-italico -->
+      <div class="dayanna">
+        <p>Este párrafo está dentro de .dayanna (selector combinado .dayanna p).</p>
+      </div>
+
+      <!-- 3) p con clase e id: .importante + #import -> el id debe ganar y mostrarse rojo -->
+      <p id="import" class="importante">Este párrafo es más importante (tiene id y clase).</p>
+
+      <h2>Sección secundaria</h2>
+
+      <!-- 4) p inmediatamente después del h2 -> h2 + p (negrita) -->
+      <p>Este párrafo está justo después del h2 (h2 + p).</p>
+
+      <!-- 5) otro p después del h2 -> h2 ~ p (tamaño aumentado); también lo afectará h2 ~ p -->
+      <p>Otro párrafo después del h2 (h2 ~ p aplica a todos los hermanos posteriores).</p>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>

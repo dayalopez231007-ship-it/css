@@ -1,0 +1,81 @@
+/* Reset */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilos base del documento.*/
+html {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px; 
+  color: #c157e8;
+}
+
+body {
+  margin: 20px;
+  padding: 40px;
+  background-color: #1e1c1c;
+}
+
+/* Selectores de etiqueta para los títulos */
+h1, h2 {
+  margin-bottom: 20px;
+}
+
+/* Estilo del encabezado de la página */
+header {
+  background: #dfe9ff;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+/* Estilos generales para las secciones */
+section {
+  background: white;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 12px;
+  color: #1a1a1a; /* texto dentro de section */
+}
+
+/* Selector de clase */
+.importante {
+  color: blue;
+}
+
+/* Selector de ID: mayor especificidad */
+#import {
+  color: red;
+}
+
+/* Selector combinado: párrafos dentro de .dayanna */
+.dayanna p {
+  color: rgb(44, 225, 12);
+  font-style: italic;
+}
+
+/* 1. Hijo directo: solo p que son hijos inmediatos de section */
+section > p {
+  color: green;
+}
+
+/* 2. Hermano adyacente: p que viene justo después de un h2 */
+h2 + p {
+  font-weight: bold;
+}
+
+/* 3. Hermanos generales: todos los p que estén después de un h2 (mismo nivel) */
+h2 ~ p {
+  font-size: 1.2rem;
+}
+
+/* Estilo del pie de página */
+footer {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 1rem;
+  color: #d3d3d3;
+}
+
+
